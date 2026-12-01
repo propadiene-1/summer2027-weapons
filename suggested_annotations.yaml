@@ -660,6 +660,14 @@ Nationwide:
       match_confidence: 1.0
       needs_review: false
       source: usaspending
+Nightwing Intelligence Solutions:
+  flags:
+    defense:
+      confirmed: false
+      detail: "DoD contracts ~$63,049,813 (2021\u20132026, 10 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
 Nissan:
   flags:
     defense:

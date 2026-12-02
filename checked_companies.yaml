@@ -306,6 +306,8 @@ british columbia investment:
   checked: '2026-09-17'
 brookfield:
   checked: '2026-10-15'
+bruce power:
+  checked: '2026-12-02'
 brunswick:
   checked: '2026-08-29'
 bti360:
@@ -328,6 +330,8 @@ cadence solutions:
   checked: '2026-10-06'
 cai:
   checked: '2026-09-15'
+calico labs:
+  checked: '2026-12-02'
 cambridge consultants:
   checked: '2026-10-31'
 camping world:
@@ -632,6 +636,8 @@ energy transfer partners:
   checked: '2026-09-12'
 enfos:
   checked: '2026-09-05'
+engelhart:
+  checked: '2026-12-02'
 enova:
   checked: '2026-09-30'
 enovation controls:
@@ -806,6 +812,8 @@ glossgenius:
   checked: '2026-08-29'
 gm financial:
   checked: '2026-09-17'
+gofundme:
+  checked: '2026-12-02'
 golden analytics:
   checked: '2026-10-30'
 goldman sachs:
@@ -942,6 +950,8 @@ id me:
   checked: '2026-09-05'
 idemia:
   checked: '2026-10-06'
+iheartmedia:
+  checked: '2026-12-02'
 illinois tool works:
   checked: '2026-09-24'
 illumio:
@@ -1066,6 +1076,8 @@ kla:
   checked: '2026-10-24'
 klaviyo:
   checked: '2026-09-13'
+klick:
+  checked: '2026-12-02'
 knowbe4:
   checked: '2026-11-02'
 koch industries:
@@ -1092,6 +1104,8 @@ lennox international:
   checked: '2026-09-18'
 leonardo:
   checked: '2026-10-18'
+lettuce entertain you:
+  checked: '2026-12-02'
 lexisnexis legal professional:
   checked: '2026-09-16'
 lexisnexis risk solutions:
@@ -1228,6 +1242,8 @@ modernizing medicine:
   checked: '2026-10-09'
 molina healthcare:
   checked: '2026-10-31'
+moloco:
+  checked: '2026-12-02'
 mom s meals:
   checked: '2026-11-21'
 momentive:
@@ -1262,6 +1278,8 @@ nbcuniversal:
   checked: '2026-10-04'
 ncino:
   checked: '2026-10-30'
+ncr atleos:
+  checked: '2026-12-02'
 nebraska medicine:
   checked: '2026-09-22'
 neighbor:
@@ -1440,6 +1458,8 @@ philips:
   checked: '2026-08-29'
 phillips 66:
   checked: '2026-10-08'
+physicsx:
+  checked: '2026-12-02'
 pilot:
   checked: '2026-09-10'
 pimco:
@@ -1466,6 +1486,8 @@ polaris:
   checked: '2026-08-29'
 post:
   checked: '2026-09-03'
+ppl:
+  checked: '2026-12-02'
 pqshield:
   checked: '2026-11-27'
 pretium:
@@ -1684,6 +1706,8 @@ servco:
   checked: '2026-11-28'
 servicenow:
   checked: '2026-10-14'
+shamrock foods:
+  checked: '2026-12-02'
 sharkninja:
   checked: '2026-11-12'
 sheetz:
@@ -1710,6 +1734,8 @@ signifyd:
   checked: '2026-10-06'
 simbe robotics:
   checked: '2026-10-24'
+simons foundation:
+  checked: '2026-12-02'
 simventions:
   checked: '2026-09-16'
 skydio:
@@ -1842,10 +1868,14 @@ teledyne:
   checked: '2026-08-29'
 telus digital:
   checked: '2026-08-29'
+tensordyne:
+  checked: '2026-12-02'
 tesla:
   checked: '2026-08-29'
 tessera labs:
   checked: '2026-10-15'
+texas instruments:
+  checked: '2026-12-02'
 textron:
   checked: '2026-09-03'
 thales:
@@ -1908,6 +1938,8 @@ tmeic americas:
   checked: '2026-08-29'
 together ai:
   checked: '2026-09-19'
+tokio marine north america services:
+  checked: '2026-12-02'
 tokyo electron:
   checked: '2026-09-07'
 total quality logistics:
@@ -2062,6 +2094,8 @@ walmart:
   checked: '2026-09-06'
 washington nationals:
   checked: '2026-12-01'
+waste management:
+  checked: '2026-12-02'
 waters:
   checked: '2026-11-25'
 watts water:
@@ -2070,6 +2104,8 @@ wawa:
   checked: '2026-10-10'
 waymo:
   checked: '2026-09-06'
+wayve:
+  checked: '2026-12-02'
 wec energy:
   checked: '2026-08-29'
 wellington management:
@@ -2148,3 +2184,5 @@ zs:
   checked: '2026-10-19'
 zurn elkay water solutions:
   checked: '2026-10-06'
+zynga:
+  checked: '2026-12-02'

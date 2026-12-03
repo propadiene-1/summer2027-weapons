@@ -152,6 +152,8 @@ arch capital:
   checked: '2026-09-01'
 arconic:
   checked: '2026-09-24'
+arkansas blue cross:
+  checked: '2026-12-03'
 armadin:
   checked: '2026-10-14'
 arondite:
@@ -866,6 +868,8 @@ hd supply:
   checked: '2026-09-03'
 healthpeak properties:
   checked: '2026-10-16'
+helcim:
+  checked: '2026-12-03'
 helion energy:
   checked: '2026-10-02'
 heliux:
@@ -932,6 +936,8 @@ hy vee:
   checked: '2026-09-05'
 hyster yale materials handling:
   checked: '2026-10-31'
+hyundai motor:
+  checked: '2026-12-03'
 ia:
   checked: '2026-11-20'
 iat insurance:
@@ -1092,6 +1098,8 @@ labcorp:
   checked: '2026-09-12'
 land o lakes:
   checked: '2026-09-04'
+langan engineering environmental services:
+  checked: '2026-12-03'
 lawrence livermore national laboratory llnl:
   checked: '2026-08-29'
 lazard:
@@ -1140,6 +1148,8 @@ lutron electronics:
   checked: '2026-09-25'
 lyft:
   checked: '2026-09-12'
+m t bank:
+  checked: '2026-12-03'
 mackenzie investments:
   checked: '2026-08-29'
 macy s:
@@ -1478,6 +1488,8 @@ plastipak:
   checked: '2026-09-16'
 playfly sports:
   checked: '2026-11-23'
+podium:
+  checked: '2026-12-03'
 poet:
   checked: '2026-09-03'
 point72:
@@ -1580,6 +1592,8 @@ reliable robotics:
   checked: '2026-11-17'
 renesas electronics:
   checked: '2026-10-08'
+renishaw:
+  checked: '2026-12-03'
 repsol:
   checked: '2026-08-29'
 republic airways:
@@ -1856,6 +1870,8 @@ talos:
   checked: '2026-09-09'
 tanium:
   checked: '2026-09-11'
+tapestry:
+  checked: '2026-12-03'
 target:
   checked: '2026-09-11'
 tarrant regional water district:
@@ -1874,6 +1890,8 @@ tesla:
   checked: '2026-08-29'
 tessera labs:
   checked: '2026-10-15'
+texas capital bank:
+  checked: '2026-12-03'
 texas instruments:
   checked: '2026-12-02'
 textron:
@@ -2140,6 +2158,8 @@ wisdomtree:
   checked: '2026-10-21'
 wise:
   checked: '2026-10-19'
+withum:
+  checked: '2026-12-03'
 wolf:
   checked: '2026-11-05'
 woodward governor:

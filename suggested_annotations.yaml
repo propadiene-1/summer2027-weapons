@@ -942,6 +942,14 @@ T-Mobile:
       match_confidence: 1.0
       needs_review: false
       source: usaspending
+Tapestry:
+  flags:
+    defense:
+      confirmed: false
+      detail: "DoD contracts ~$579,551,014 (2021\u20132026, 10 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
 Target:
   flags:
     defense:

@@ -14,6 +14,20 @@ AECOM:
       match_confidence: 1.0
       needs_review: false
       source: usaspending
+Abbott:
+  flags:
+    defense:
+      confirmed: false
+      detail: "DoD contracts ~$2,814,400,068 (2021\u20132026, 10 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
+    ice:
+      confirmed: false
+      detail: "ICE contracts ~$11,836,676 (2021\u20132026, 3 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
 Acuity:
   flags:
     defense:
@@ -254,6 +268,14 @@ Dev Technology Group:
       match_confidence: 1.0
       needs_review: false
       source: usaspending
+Dewberry:
+  flags:
+    defense:
+      confirmed: false
+      detail: "DoD contracts ~$83,460,691 (2021\u20132026, 10 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
 Draper:
   flags:
     defense:
@@ -313,6 +335,14 @@ GCI:
     defense:
       confirmed: false
       detail: "DoD contracts ~$624,562,362 (2021\u20132026, 10 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
+GHD:
+  flags:
+    defense:
+      confirmed: false
+      detail: "DoD contracts ~$110,380,800 (2021\u20132026, 7 awards)"
       match_confidence: 1.0
       needs_review: false
       source: usaspending
@@ -473,6 +503,20 @@ International:
     ice:
       confirmed: false
       detail: "ICE contracts ~$798,239,542 (2021\u20132026, 5 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
+Johnson Controls:
+  flags:
+    defense:
+      confirmed: false
+      detail: "DoD contracts ~$749,370,901 (2021\u20132026, 10 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
+    ice:
+      confirmed: false
+      detail: "ICE contracts ~$2,838,724 (2021\u20132026, 10 awards)"
       match_confidence: 1.0
       needs_review: false
       source: usaspending
@@ -915,6 +959,14 @@ Stantec:
     defense:
       confirmed: false
       detail: "DoD contracts ~$203,793,651 (2021\u20132026, 10 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
+Starkey:
+  flags:
+    ice:
+      confirmed: false
+      detail: "ICE contracts ~$19,998,693 (2021\u20132026, 1 awards)"
       match_confidence: 1.0
       needs_review: false
       source: usaspending

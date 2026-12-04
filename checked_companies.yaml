@@ -8,6 +8,8 @@ ab inbev:
   checked: '2026-11-13'
 abb:
   checked: '2026-09-09'
+abbott:
+  checked: '2026-12-04'
 abbvie:
   checked: '2026-08-29'
 abridge:
@@ -268,6 +270,8 @@ blizzard entertainment:
   checked: '2026-11-15'
 blue cross and blue shield of kansas:
   checked: '2026-09-18'
+blue cross blue shield of massachusetts:
+  checked: '2026-12-04'
 blue cross blue shield of michigan:
   checked: '2026-10-06'
 bluecross blueshield of nebraska:
@@ -334,6 +338,8 @@ cai:
   checked: '2026-09-15'
 calico labs:
   checked: '2026-12-02'
+cambridge associates:
+  checked: '2026-12-04'
 cambridge consultants:
   checked: '2026-10-31'
 camping world:
@@ -358,6 +364,8 @@ carbon robotics:
   checked: '2026-10-14'
 cardinal health:
   checked: '2026-09-01'
+carebridge:
+  checked: '2026-12-04'
 caresource:
   checked: '2026-10-30'
 cargurus:
@@ -378,6 +386,8 @@ caterpillar:
   checked: '2026-09-04'
 cdm smith:
   checked: '2026-09-05'
+cell signaling technology:
+  checked: '2026-12-04'
 cencora:
   checked: '2026-09-26'
 cenovus energy:
@@ -396,6 +406,8 @@ chatham financial:
   checked: '2026-11-12'
 chicago trading:
   checked: '2026-08-29'
+chick fil a:
+  checked: '2026-12-04'
 chs:
   checked: '2026-09-25'
 chubb:
@@ -556,6 +568,8 @@ dev technology:
   checked: '2026-09-02'
 devon energy:
   checked: '2026-08-29'
+dewberry:
+  checked: '2026-12-04'
 diamondback energy:
   checked: '2026-08-29'
 dick s sporting goods:
@@ -608,6 +622,8 @@ ecolab:
   checked: '2026-08-29'
 edison international:
   checked: '2026-09-01'
+ekimetrics:
+  checked: '2026-12-04'
 elanco:
   checked: '2026-10-10'
 electronic arts:
@@ -804,6 +820,8 @@ genworth financial:
   checked: '2026-08-29'
 georgian partners growth:
   checked: '2026-11-20'
+ghd:
+  checked: '2026-12-04'
 glean:
   checked: '2026-10-02'
 glencore:
@@ -1044,6 +1062,8 @@ john deere:
   checked: '2026-09-02'
 johns hopkins applied physics laboratory:
   checked: '2026-09-01'
+johnson controls:
+  checked: '2026-12-04'
 johnson johnson:
   checked: '2026-08-29'
 jomboy media:
@@ -1490,6 +1510,8 @@ playfly sports:
   checked: '2026-11-23'
 podium:
   checked: '2026-12-03'
+podium automation:
+  checked: '2026-12-04'
 poet:
   checked: '2026-09-03'
 point72:
@@ -1516,6 +1538,8 @@ prizepicks:
   checked: '2026-10-28'
 procter gamble:
   checked: '2026-08-29'
+proofpoint:
+  checked: '2026-12-04'
 protective life:
   checked: '2026-09-09'
 protiviti:
@@ -1608,6 +1632,8 @@ revel:
   checked: '2026-09-09'
 revelyst:
   checked: '2026-11-28'
+reyes coca cola:
+  checked: '2026-12-04'
 rf smart:
   checked: '2026-09-09'
 rhombus:
@@ -1762,6 +1788,10 @@ snap:
   checked: '2026-10-15'
 snowflake:
   checked: '2026-11-20'
+socotec uk ireland:
+  checked: '2026-12-04'
+sonatype:
+  checked: '2026-12-04'
 sonos:
   checked: '2026-10-28'
 sony:
@@ -1806,6 +1836,8 @@ stantec:
   checked: '2026-11-23'
 staples:
   checked: '2026-11-03'
+starkey:
+  checked: '2026-12-04'
 state affairs:
   checked: '2026-10-14'
 state farm:
@@ -1902,6 +1934,8 @@ the aerospace:
   checked: '2026-09-10'
 the allen institute for ai:
   checked: '2026-10-20'
+the andersons:
+  checked: '2026-12-04'
 the boeing:
   checked: '2026-08-29'
 the brattle:

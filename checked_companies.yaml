@@ -500,6 +500,8 @@ covestro:
   checked: '2026-09-10'
 cox:
   checked: '2026-09-05'
+crane:
+  checked: '2026-12-05'
 creative artists agency:
   checked: '2026-10-20'
 crowdstrike:
@@ -736,6 +738,8 @@ finastra:
   checked: '2026-08-29'
 first citizens bancshares:
   checked: '2026-09-21'
+first financial bank:
+  checked: '2026-12-05'
 first national bank:
   checked: '2026-09-01'
 first resonance:
@@ -1080,6 +1084,8 @@ k2 space:
   checked: '2026-09-09'
 kainos:
   checked: '2026-10-12'
+kawartha dairy:
+  checked: '2026-12-05'
 kensho:
   checked: '2026-09-10'
 ketjen:
@@ -1212,6 +1218,8 @@ mcdonald s:
   checked: '2026-11-17'
 mckesson:
   checked: '2026-09-03'
+mckinstry:
+  checked: '2026-12-05'
 medline:
   checked: '2026-09-01'
 medpace:
@@ -1310,6 +1318,8 @@ ncino:
   checked: '2026-10-30'
 ncr atleos:
   checked: '2026-12-02'
+ncr voyix:
+  checked: '2026-12-05'
 nebraska medicine:
   checked: '2026-09-22'
 neighbor:
@@ -1392,6 +1402,8 @@ obsidian entertainment:
   checked: '2026-10-31'
 occ:
   checked: '2026-09-18'
+oclc:
+  checked: '2026-12-05'
 octaura:
   checked: '2026-11-16'
 old mission:
@@ -1524,6 +1536,8 @@ ppl:
   checked: '2026-12-02'
 pqshield:
   checked: '2026-11-27'
+preference model:
+  checked: '2026-12-05'
 pretium:
   checked: '2026-10-31'
 pricewaterhousecoopers pwc:
@@ -1746,6 +1760,8 @@ servco:
   checked: '2026-11-28'
 servicenow:
   checked: '2026-10-14'
+seven research:
+  checked: '2026-12-05'
 shamrock foods:
   checked: '2026-12-02'
 sharkninja:
@@ -1822,6 +1838,8 @@ spirit aerosystems:
   checked: '2026-09-09'
 splc:
   checked: '2026-12-01'
+spotify:
+  checked: '2026-12-05'
 springs window fashions:
   checked: '2026-08-29'
 stackav:
@@ -1836,6 +1854,8 @@ stantec:
   checked: '2026-11-23'
 staples:
   checked: '2026-11-03'
+starfish space:
+  checked: '2026-12-05'
 starkey:
   checked: '2026-12-04'
 state affairs:
@@ -1898,6 +1918,8 @@ t rowe price:
   checked: '2026-09-04'
 tacit:
   checked: '2026-11-12'
+tactile medical:
+  checked: '2026-12-05'
 talos:
   checked: '2026-09-09'
 tanium:
@@ -1918,6 +1940,8 @@ telus digital:
   checked: '2026-08-29'
 tensordyne:
   checked: '2026-12-02'
+terrapower:
+  checked: '2026-12-05'
 tesla:
   checked: '2026-08-29'
 tessera labs:
@@ -1928,6 +1952,8 @@ texas instruments:
   checked: '2026-12-02'
 textron:
   checked: '2026-09-03'
+teza technologies:
+  checked: '2026-12-05'
 thales:
   checked: '2026-10-06'
 the aerospace:
@@ -2074,8 +2100,12 @@ urbn:
   checked: '2026-09-14'
 ursa major:
   checked: '2026-10-24'
+us foods:
+  checked: '2026-12-05'
 usaa:
   checked: '2026-09-10'
+usafacts:
+  checked: '2026-12-05'
 v2x:
   checked: '2026-09-18'
 vanguard:
@@ -2216,6 +2246,8 @@ xcel energy:
   checked: '2026-09-07'
 xcimer energy:
   checked: '2026-09-12'
+xometry:
+  checked: '2026-12-05'
 xpeng motors:
   checked: '2026-09-22'
 zebra technologies:

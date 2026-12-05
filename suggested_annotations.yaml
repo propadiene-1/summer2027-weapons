@@ -962,6 +962,14 @@ Stantec:
       match_confidence: 1.0
       needs_review: false
       source: usaspending
+Starfish Space:
+  flags:
+    defense:
+      confirmed: false
+      detail: "DoD contracts ~$93,922,894 (2021\u20132026, 10 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
 Starkey:
   flags:
     ice:
@@ -1047,6 +1055,14 @@ The Boeing Company:
     defense:
       confirmed: false
       detail: "DoD contracts ~$129,476,217,771 (2021\u20132026, 10 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
+US Foods:
+  flags:
+    defense:
+      confirmed: false
+      detail: "DoD contracts ~$165,106,676 (2021\u20132026, 10 awards)"
       match_confidence: 1.0
       needs_review: false
       source: usaspending

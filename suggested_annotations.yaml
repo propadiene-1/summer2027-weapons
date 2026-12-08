@@ -938,6 +938,14 @@ Snap:
       match_confidence: 1.0
       needs_review: false
       source: usaspending
+Solventum:
+  flags:
+    defense:
+      confirmed: false
+      detail: "DoD contracts ~$95,164,277 (2021\u20132026, 10 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
 Space Dynamics Laboratory:
   flags:
     defense:

@@ -14,6 +14,8 @@ abbvie:
   checked: '2026-08-29'
 abridge:
   checked: '2026-10-16'
+absci:
+  checked: '2026-12-10'
 acadian asset management:
   checked: '2026-10-14'
 ace hardware:
@@ -244,6 +246,10 @@ basis research institute:
   checked: '2026-11-18'
 bass pro shops:
   checked: '2026-09-16'
+baxter international:
+  checked: '2026-12-10'
+bayesian health:
+  checked: '2026-12-10'
 bedrock robotics:
   checked: '2026-09-11'
 belvedere trading:
@@ -340,6 +346,8 @@ cai:
   checked: '2026-09-15'
 calico labs:
   checked: '2026-12-02'
+callaway golf:
+  checked: '2026-12-10'
 cambridge associates:
   checked: '2026-12-04'
 cambridge consultants:
@@ -648,6 +656,8 @@ emc insurance:
   checked: '2026-09-12'
 emergent:
   checked: '2026-12-01'
+emerson collective:
+  checked: '2026-12-10'
 emerson electric:
   checked: '2026-09-11'
 empirical foods:
@@ -680,6 +690,8 @@ ep wealth advisors:
   checked: '2026-11-21'
 epic games:
   checked: '2026-08-29'
+epri:
+  checked: '2026-12-10'
 eqt:
   checked: '2026-10-22'
 equifax:
@@ -766,6 +778,8 @@ formulary financial:
   checked: '2026-11-11'
 fortrea:
   checked: '2026-11-10'
+forward networks:
+  checked: '2026-12-10'
 franklin electric:
   checked: '2026-09-24'
 freddie mac:
@@ -842,6 +856,8 @@ glossgenius:
   checked: '2026-08-29'
 gm financial:
   checked: '2026-09-17'
+goaly:
+  checked: '2026-12-10'
 gofundme:
   checked: '2026-12-02'
 golden analytics:
@@ -1096,6 +1112,8 @@ kawartha dairy:
   checked: '2026-12-05'
 kensho:
   checked: '2026-09-10'
+kentucky farm bureau:
+  checked: '2026-12-10'
 ketjen:
   checked: '2026-09-11'
 keybank:
@@ -1252,6 +1270,8 @@ merck:
   checked: '2026-09-08'
 mercor:
   checked: '2026-09-17'
+mercury:
+  checked: '2026-12-10'
 merqube:
   checked: '2026-12-08'
 merrick:
@@ -1634,6 +1654,8 @@ red ventures:
   checked: '2026-09-26'
 red wing shoe:
   checked: '2026-11-06'
+redapt:
+  checked: '2026-12-10'
 redgate:
   checked: '2026-10-20'
 regeneron pharmaceuticals:
@@ -1898,6 +1920,8 @@ steel dynamics:
   checked: '2026-09-03'
 stepstone:
   checked: '2026-08-29'
+stifel:
+  checked: '2026-12-10'
 stoke space:
   checked: '2026-09-03'
 str:
@@ -1986,6 +2010,8 @@ the aerospace:
   checked: '2026-09-10'
 the allen institute for ai:
   checked: '2026-10-20'
+the american housing:
+  checked: '2026-12-10'
 the andersons:
   checked: '2026-12-04'
 the boeing:
@@ -2170,10 +2196,16 @@ veterans united:
   checked: '2026-11-10'
 viam:
   checked: '2026-09-11'
+viavi solutions:
+  checked: '2026-12-10'
 viget:
   checked: '2026-10-09'
+viking forest products:
+  checked: '2026-12-10'
 viking global:
   checked: '2026-09-22'
+virginia green:
+  checked: '2026-12-10'
 virtu financial:
   checked: '2026-08-29'
 visa:
@@ -2248,6 +2280,8 @@ whitewater midstream:
   checked: '2026-08-29'
 william blair:
   checked: '2026-10-23'
+williams international:
+  checked: '2026-12-10'
 wipfli:
   checked: '2026-09-06'
 wisdomtree:

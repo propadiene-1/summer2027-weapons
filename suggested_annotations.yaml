@@ -622,6 +622,14 @@ Merck:
       match_confidence: 1.0
       needs_review: false
       source: usaspending
+Mercury:
+  flags:
+    defense:
+      confirmed: false
+      detail: "DoD contracts ~$208,234,183 (2021\u20132026, 5 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
 Merrick:
   flags:
     defense:
@@ -1095,6 +1103,14 @@ WSP:
     defense:
       confirmed: false
       detail: "DoD contracts ~$976,054,376 (2021\u20132026, 10 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
+Williams International:
+  flags:
+    defense:
+      confirmed: false
+      detail: "DoD contracts ~$81,943,480 (2021\u20132026, 10 awards)"
       match_confidence: 1.0
       needs_review: false
       source: usaspending

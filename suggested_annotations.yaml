@@ -970,6 +970,14 @@ Spirit AeroSystems:
       match_confidence: 1.0
       needs_review: false
       source: usaspending
+Standard Aero:
+  flags:
+    defense:
+      confirmed: false
+      detail: "DoD contracts ~$339,066,536 (2021\u20132026, 10 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
 Stantec:
   flags:
     defense:

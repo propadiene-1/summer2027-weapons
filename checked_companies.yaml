@@ -118,6 +118,8 @@ american family insurance:
   checked: '2026-09-19'
 ameriprise financial:
   checked: '2026-09-02'
+ametek:
+  checked: '2026-12-15'
 amgen:
   checked: '2026-09-12'
 amperity:
@@ -150,6 +152,8 @@ apple bank:
   checked: '2026-10-08'
 applied materials:
   checked: '2026-09-05'
+aptima:
+  checked: '2026-12-15'
 aqr capital management:
   checked: '2026-08-29'
 aquatic capital management:
@@ -176,12 +180,18 @@ arthur j gallagher:
   checked: '2026-08-29'
 asana:
   checked: '2026-12-12'
+ascend learning:
+  checked: '2026-12-15'
 ascension:
   checked: '2026-10-13'
 asml:
   checked: '2026-11-13'
 aspentech:
   checked: '2026-09-16'
+aspida:
+  checked: '2026-12-15'
+asrc federal:
+  checked: '2026-12-15'
 associated bank:
   checked: '2026-10-20'
 assurant:
@@ -286,6 +296,8 @@ blackstone:
   checked: '2026-08-29'
 blizzard entertainment:
   checked: '2026-11-15'
+bloom energy:
+  checked: '2026-12-15'
 blue cross and blue shield of kansas:
   checked: '2026-09-18'
 blue cross blue shield of massachusetts:
@@ -394,6 +406,8 @@ cargurus:
   checked: '2026-11-24'
 carnegie mellon university:
   checked: '2026-11-14'
+carnival:
+  checked: '2026-12-15'
 carpenter technology:
   checked: '2026-11-28'
 carrier global:
@@ -408,6 +422,8 @@ caterpillar:
   checked: '2026-09-04'
 cdm smith:
   checked: '2026-09-05'
+celestica:
+  checked: '2026-12-15'
 cell signaling technology:
   checked: '2026-12-04'
 cencora:
@@ -448,6 +464,8 @@ citi:
   checked: '2026-09-02'
 citizens financial:
   checked: '2026-09-11'
+city of woodstock:
+  checked: '2026-12-15'
 clarios:
   checked: '2026-09-02'
 clean harbors:
@@ -484,6 +502,8 @@ commonai c i c:
   checked: '2026-10-21'
 commonwealth fusion systems:
   checked: '2026-10-28'
+commonwealth of massachusetts:
+  checked: '2026-12-15'
 commure:
   checked: '2026-09-12'
 compassion international:
@@ -510,6 +530,8 @@ corning:
   checked: '2026-09-02'
 corteva:
   checked: '2026-09-12'
+coserv:
+  checked: '2026-12-15'
 costar:
   checked: '2026-09-14'
 costco:
@@ -530,6 +552,8 @@ crane:
   checked: '2026-12-05'
 creative artists agency:
   checked: '2026-10-20'
+crocs:
+  checked: '2026-12-15'
 crowdstrike:
   checked: '2026-11-06'
 crum forster insurance:
@@ -786,6 +810,8 @@ flow traders:
   checked: '2026-08-29'
 fnbo:
   checked: '2026-09-15'
+foot locker:
+  checked: '2026-12-15'
 formfactor:
   checked: '2026-12-11'
 formlabs:
@@ -798,6 +824,8 @@ forward networks:
   checked: '2026-12-10'
 franklin electric:
   checked: '2026-09-24'
+frazer nash consultancy:
+  checked: '2026-12-15'
 freddie mac:
   checked: '2026-08-29'
 freestone capital management:
@@ -870,6 +898,8 @@ glean:
   checked: '2026-10-02'
 glencore:
   checked: '2026-10-28'
+global partners:
+  checked: '2026-12-15'
 globalfoundries:
   checked: '2026-09-03'
 glossgenius:
@@ -954,6 +984,8 @@ highgate:
   checked: '2026-09-15'
 highmark health:
   checked: '2026-10-07'
+hightower advisors:
+  checked: '2026-12-15'
 hilb:
   checked: '2026-10-16'
 hilton worldwide:
@@ -1028,6 +1060,8 @@ idemia:
   checked: '2026-10-06'
 iheartmedia:
   checked: '2026-12-02'
+illinois housing development authority:
+  checked: '2026-12-15'
 illinois tool works:
   checked: '2026-09-24'
 illumio:
@@ -1062,6 +1096,8 @@ integration innovation i3:
   checked: '2026-11-10'
 intel:
   checked: '2026-09-03'
+interactive brokers:
+  checked: '2026-12-15'
 intercept:
   checked: '2026-11-28'
 intercontinental exchange:
@@ -1074,10 +1110,14 @@ intuit:
   checked: '2026-08-29'
 intuitive surgical:
   checked: '2026-10-29'
+invenergy:
+  checked: '2026-12-15'
 inversion space:
   checked: '2026-10-20'
 invesco:
   checked: '2026-09-30'
+investment institute:
+  checked: '2026-12-15'
 iridium communications:
   checked: '2026-09-30'
 isam:
@@ -1170,18 +1210,24 @@ kroll bond rating agency:
   checked: '2026-12-08'
 kyndryl:
   checked: '2026-10-06'
+kyowa kirin:
+  checked: '2026-12-15'
 l l bean:
   checked: '2026-11-07'
 labcorp:
   checked: '2026-09-12'
 land o lakes:
   checked: '2026-09-04'
+landmark credit union:
+  checked: '2026-12-15'
 langan engineering environmental services:
   checked: '2026-12-03'
 lawrence livermore national laboratory llnl:
   checked: '2026-08-29'
 lazard:
   checked: '2026-09-19'
+legence:
+  checked: '2026-12-15'
 leidos:
   checked: '2026-08-29'
 lendable:
@@ -1204,6 +1250,8 @@ lifeway:
   checked: '2026-11-24'
 lightmatter:
   checked: '2026-11-17'
+lilly usa:
+  checked: '2026-12-15'
 linkedin:
   checked: '2026-10-21'
 live oak bank:
@@ -1392,6 +1440,8 @@ netflix:
   checked: '2026-10-14'
 netic:
   checked: '2026-12-01'
+netjets:
+  checked: '2026-12-15'
 netsmart:
   checked: '2026-09-18'
 neuberger berman:

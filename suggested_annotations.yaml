@@ -14,6 +14,14 @@ AECOM:
       match_confidence: 1.0
       needs_review: false
       source: usaspending
+ASRC Federal:
+  flags:
+    defense:
+      confirmed: false
+      detail: "DoD contracts ~$1,141,693,027 (2021\u20132026, 7 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
 Abbott:
   flags:
     defense:
@@ -95,6 +103,14 @@ Appian:
     defense:
       confirmed: false
       detail: "DoD contracts ~$119,666,081 (2021\u20132026, 10 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
+Aptima:
+  flags:
+    defense:
+      confirmed: false
+      detail: "DoD contracts ~$64,021,394 (2021\u20132026, 10 awards)"
       match_confidence: 1.0
       needs_review: false
       source: usaspending

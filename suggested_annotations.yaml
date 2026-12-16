@@ -922,6 +922,14 @@ Scale AI:
       match_confidence: 1.0
       needs_review: false
       source: usaspending
+Siemens:
+  flags:
+    defense:
+      confirmed: false
+      detail: "DoD contracts ~$1,156,372,994 (2021\u20132026, 10 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
 Sierra:
   flags:
     defense:

@@ -922,6 +922,14 @@ Scale AI:
       match_confidence: 1.0
       needs_review: false
       source: usaspending
+Schneider Electric:
+  flags:
+    defense:
+      confirmed: false
+      detail: "DoD contracts ~$225,710,723 (2021\u20132026, 10 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
 Siemens:
   flags:
     defense:

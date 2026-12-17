@@ -152,6 +152,8 @@ apex analytix:
   checked: '2026-09-17'
 appian:
   checked: '2026-08-29'
+apple:
+  checked: '2026-12-17'
 apple bank:
   checked: '2026-10-08'
 applied materials:
@@ -750,6 +752,8 @@ equifax:
   checked: '2026-10-14'
 equipmentshare:
   checked: '2026-09-15'
+equitable:
+  checked: '2026-12-17'
 ercot:
   checked: '2026-09-09'
 erie insurance:
@@ -804,6 +808,8 @@ fifth third bank:
   checked: '2026-09-01'
 figma:
   checked: '2026-09-15'
+figure:
+  checked: '2026-12-17'
 finastra:
   checked: '2026-08-29'
 first citizens bancshares:
@@ -946,6 +952,8 @@ great southern wood preserving:
   checked: '2026-11-21'
 greenheck:
   checked: '2026-09-05'
+greenlancer:
+  checked: '2026-12-17'
 greystone:
   checked: '2026-11-12'
 grow financial federal credit union:
@@ -970,6 +978,8 @@ hadrian:
   checked: '2026-09-03'
 haleon:
   checked: '2026-12-12'
+handshake:
+  checked: '2026-12-17'
 harvey:
   checked: '2026-10-03'
 haskell:
@@ -1098,6 +1108,8 @@ infleqtion:
   checked: '2026-10-28'
 ingredion:
   checked: '2026-09-02'
+inmar intelligence:
+  checked: '2026-12-17'
 innovative defense technologies:
   checked: '2026-10-06'
 innovative systems:
@@ -1456,6 +1468,8 @@ nelnet:
   checked: '2026-10-03'
 neros technologies:
   checked: '2026-11-22'
+netapp:
+  checked: '2026-12-17'
 netflix:
   checked: '2026-10-14'
 netic:
@@ -1814,8 +1828,12 @@ riverlane:
   checked: '2026-10-29'
 riverside research:
   checked: '2026-11-06'
+rivian:
+  checked: '2026-12-17'
 rivian and volkswagen technologies:
   checked: '2026-09-05'
+rli:
+  checked: '2026-12-17'
 road commission for oakland county:
   checked: '2026-11-17'
 robert bosch venture capital:
@@ -1886,6 +1904,8 @@ saviynt:
   checked: '2026-10-27'
 scale ai:
   checked: '2026-09-05'
+schneider electric:
+  checked: '2026-12-17'
 schnucks:
   checked: '2026-11-22'
 schonfeld:

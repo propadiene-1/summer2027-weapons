@@ -54,6 +54,8 @@ aflac:
   checked: '2026-10-27'
 agco:
   checked: '2026-10-15'
+aggreko:
+  checked: '2026-12-19'
 aig:
   checked: '2026-09-02'
 air products:
@@ -150,6 +152,8 @@ apex:
   checked: '2026-09-04'
 apex analytix:
   checked: '2026-09-17'
+apex clean energy:
+  checked: '2026-12-19'
 appian:
   checked: '2026-08-29'
 apple:
@@ -292,6 +296,8 @@ berrydunn:
   checked: '2026-08-29'
 biodesix:
   checked: '2026-11-10'
+biogen:
+  checked: '2026-12-19'
 biohub:
   checked: '2026-11-21'
 biomarin:
@@ -364,6 +370,8 @@ brunswick:
   checked: '2026-08-29'
 bti360:
   checked: '2026-08-29'
+burford capital:
+  checked: '2026-12-19'
 burlington stores:
   checked: '2026-09-09'
 burns engineering:
@@ -472,6 +480,8 @@ cigna:
   checked: '2026-08-29'
 circleback:
   checked: '2026-08-29'
+cisco:
+  checked: '2026-12-19'
 citadel:
   checked: '2026-08-29'
 citi:
@@ -692,6 +702,8 @@ dwyeromega:
   checked: '2026-11-06'
 dymon asia capital:
   checked: '2026-12-01'
+eaton:
+  checked: '2026-12-19'
 ecolab:
   checked: '2026-08-29'
 edison international:
@@ -776,6 +788,8 @@ eulerity:
   checked: '2026-09-02'
 eversource energy:
   checked: '2026-11-06'
+evolve technology:
+  checked: '2026-12-19'
 exacare ai:
   checked: '2026-11-11'
 excellus bcbs:
@@ -866,6 +880,8 @@ g research:
   checked: '2026-08-29'
 galaxy:
   checked: '2026-12-11'
+galderma:
+  checked: '2026-12-19'
 gallup:
   checked: '2026-09-09'
 garda capital partners:
@@ -1056,6 +1072,8 @@ hud:
   checked: '2026-12-16'
 hudl:
   checked: '2026-09-11'
+hudson pacific properties:
+  checked: '2026-12-19'
 hudson river trading:
   checked: '2026-08-29'
 humana:
@@ -1154,6 +1172,8 @@ invesco:
   checked: '2026-09-30'
 investment institute:
   checked: '2026-12-15'
+investure:
+  checked: '2026-12-19'
 iridium communications:
   checked: '2026-09-30'
 isam:
@@ -1228,6 +1248,8 @@ kinder morgan:
   checked: '2026-09-02'
 kion:
   checked: '2026-10-23'
+kira learning:
+  checked: '2026-12-19'
 kkr:
   checked: '2026-10-06'
 kla:
@@ -1268,6 +1290,8 @@ lazard:
   checked: '2026-09-19'
 learfield:
   checked: '2026-12-18'
+learfield amplify:
+  checked: '2026-12-19'
 legence:
   checked: '2026-12-15'
 leidos:
@@ -1424,10 +1448,14 @@ microsoft:
   checked: '2026-09-02'
 midland states bank:
   checked: '2026-10-06'
+millerknoll:
+  checked: '2026-12-19'
 milliman:
   checked: '2026-11-21'
 mindex:
   checked: '2026-10-02'
+mirego:
+  checked: '2026-12-19'
 mitsubishi ufg:
   checked: '2026-10-09'
 mks instruments:
@@ -1572,6 +1600,8 @@ oclc:
   checked: '2026-12-05'
 octaura:
   checked: '2026-11-16'
+oil dri of america:
+  checked: '2026-12-19'
 old mission:
   checked: '2026-08-29'
 olix:
@@ -1838,6 +1868,8 @@ revel:
   checked: '2026-09-09'
 revelyst:
   checked: '2026-11-28'
+revolution medicines:
+  checked: '2026-12-19'
 reyes coca cola:
   checked: '2026-12-04'
 rf smart:
@@ -1892,6 +1924,8 @@ rrs:
   checked: '2026-08-29'
 rsm:
   checked: '2026-09-03'
+rubrik:
+  checked: '2026-12-19'
 rugged robotics:
   checked: '2026-10-08'
 ryan:
@@ -1922,6 +1956,8 @@ samsung research america:
   checked: '2026-11-04'
 sanofi:
   checked: '2026-10-30'
+santander:
+  checked: '2026-12-19'
 saputo:
   checked: '2026-11-28'
 saronic:

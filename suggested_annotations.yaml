@@ -230,6 +230,14 @@ Caterpillar:
       match_confidence: 1.0
       needs_review: false
       source: usaspending
+Cisco:
+  flags:
+    defense:
+      confirmed: false
+      detail: "DoD contracts ~$587,279,678 (2021\u20132026, 8 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
 Citi:
   flags:
     defense:
@@ -297,6 +305,14 @@ Draper:
     defense:
       confirmed: false
       detail: "DoD contracts ~$4,784,615,061 (2021\u20132026, 10 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
+Eaton:
+  flags:
+    defense:
+      confirmed: false
+      detail: "DoD contracts ~$78,572,751 (2021\u20132026, 8 awards)"
       match_confidence: 1.0
       needs_review: false
       source: usaspending

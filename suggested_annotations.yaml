@@ -82,6 +82,20 @@ Amazon:
       match_confidence: 1.0
       needs_review: false
       source: usaspending
+Amentum:
+  flags:
+    defense:
+      confirmed: false
+      detail: "DoD contracts ~$15,723,597,444 (2021\u20132026, 10 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
+    ice:
+      confirmed: false
+      detail: "ICE contracts ~$1,568,003,790 (2021\u20132026, 4 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
 AnaVation:
   flags:
     defense:
@@ -873,6 +887,14 @@ Regeneron Pharmaceuticals:
     defense:
       confirmed: false
       detail: "DoD contracts ~$5,565,000,000 (2021\u20132026, 1 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
+Rio Tinto:
+  flags:
+    defense:
+      confirmed: false
+      detail: "DoD contracts ~$54,249,724 (2021\u20132026, 4 awards)"
       match_confidence: 1.0
       needs_review: false
       source: usaspending

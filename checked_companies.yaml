@@ -288,6 +288,8 @@ baxter international:
   checked: '2026-12-10'
 bayesian health:
   checked: '2026-12-10'
+bdo canada:
+  checked: '2026-12-24'
 bedrock robotics:
   checked: '2026-09-11'
 belvedere trading:
@@ -488,6 +490,8 @@ cibc:
   checked: '2026-09-05'
 cigna:
   checked: '2026-08-29'
+cincinnati financial:
+  checked: '2026-12-24'
 circleback:
   checked: '2026-08-29'
 cisco:
@@ -506,6 +510,8 @@ clean harbors:
   checked: '2026-10-29'
 cleveland cliffs:
   checked: '2026-09-14'
+clo virtual fashion:
+  checked: '2026-12-24'
 clorox:
   checked: '2026-09-03'
 cloudflare:
@@ -548,10 +554,14 @@ compeer financial:
   checked: '2026-08-29'
 conning:
   checked: '2026-12-01'
+connor clark lunn financial:
+  checked: '2026-12-24'
 conocophillips:
   checked: '2026-08-29'
 constellation energy:
   checked: '2026-09-10'
+consumers credit union:
+  checked: '2026-12-24'
 continental properties:
   checked: '2026-12-18'
 continental resources:
@@ -1008,6 +1018,8 @@ grow therapy:
   checked: '2026-09-23'
 gti energy:
   checked: '2026-11-21'
+guardant health:
+  checked: '2026-12-24'
 guardian life:
   checked: '2026-09-14'
 guidestone:
@@ -1176,6 +1188,8 @@ integration innovation i3:
   checked: '2026-11-10'
 intel:
   checked: '2026-09-03'
+intera:
+  checked: '2026-12-24'
 interactive brokers:
   checked: '2026-12-15'
 intercept:
@@ -1274,6 +1288,8 @@ kinder morgan:
   checked: '2026-09-02'
 kion:
   checked: '2026-10-23'
+kipp dc:
+  checked: '2026-12-24'
 kira learning:
   checked: '2026-12-19'
 kkr:
@@ -1556,6 +1572,8 @@ netsmart:
   checked: '2026-09-18'
 neuberger berman:
   checked: '2026-09-23'
+neurocrine biosciences:
+  checked: '2026-12-24'
 new york mets:
   checked: '2026-10-03'
 newell brands:
@@ -1626,6 +1644,8 @@ obsidian entertainment:
   checked: '2026-10-31'
 occ:
   checked: '2026-09-18'
+oceanx:
+  checked: '2026-12-24'
 oclc:
   checked: '2026-12-05'
 octaura:
@@ -2198,6 +2218,8 @@ stripe:
   checked: '2026-10-01'
 stryker:
   checked: '2026-08-31'
+summit credit union:
+  checked: '2026-12-24'
 sun life:
   checked: '2026-09-17'
 superhuman:

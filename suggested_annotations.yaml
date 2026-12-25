@@ -490,6 +490,14 @@ Haskell:
       match_confidence: 1.0
       needs_review: false
       source: usaspending
+Hendrickson:
+  flags:
+    defense:
+      confirmed: false
+      detail: "DoD contracts ~$70,726,703 (2021\u20132026, 10 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
 Hewlett Packard Enterprise:
   flags:
     defense:
@@ -858,6 +866,14 @@ Phillips 66:
       match_confidence: 1.0
       needs_review: false
       source: usaspending
+Plexus:
+  flags:
+    defense:
+      confirmed: false
+      detail: "DoD contracts ~$72,935,418 (2021\u20132026, 10 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
 Polaris:
   flags:
     defense:
@@ -1117,6 +1133,14 @@ Teledyne:
     defense:
       confirmed: false
       detail: "DoD contracts ~$3,235,435,557 (2021\u20132026, 10 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
+Tepa:
+  flags:
+    defense:
+      confirmed: false
+      detail: "DoD contracts ~$331,573,917 (2021\u20132026, 10 awards)"
       match_confidence: 1.0
       needs_review: false
       source: usaspending

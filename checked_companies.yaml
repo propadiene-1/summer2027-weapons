@@ -40,6 +40,8 @@ advanced space:
   checked: '2026-10-29'
 aecom:
   checked: '2026-10-15'
+aecon:
+  checked: '2026-12-26'
 aegon asset management:
   checked: '2026-10-26'
 aerotech:
@@ -88,6 +90,8 @@ allegheny county:
   checked: '2026-08-29'
 allen control systems:
   checked: '2026-09-09'
+allen institute:
+  checked: '2026-12-26'
 alliance laundry systems:
   checked: '2026-09-17'
 allianz:
@@ -124,6 +128,10 @@ american express:
   checked: '2026-08-29'
 american family insurance:
   checked: '2026-09-19'
+american national:
+  checked: '2026-12-26'
+americo financial life and annuity:
+  checked: '2026-12-26'
 ameriprise financial:
   checked: '2026-09-02'
 ametek:
@@ -218,6 +226,8 @@ astranis:
   checked: '2026-09-23'
 astrazeneca:
   checked: '2026-11-06'
+atb technologies:
+  checked: '2026-12-26'
 atc:
   checked: '2026-09-17'
 athene:
@@ -266,6 +276,8 @@ bank of montreal:
   checked: '2026-09-05'
 barclays:
   checked: '2026-09-04'
+barge design solutions:
+  checked: '2026-12-26'
 baringa:
   checked: '2026-11-05'
 barnes thornburg:
@@ -298,10 +310,14 @@ benchling:
   checked: '2026-11-23'
 berkshire hathaway energy:
   checked: '2026-10-21'
+berkshire hathaway specialty insurance:
+  checked: '2026-12-26'
 berrydunn:
   checked: '2026-08-29'
 bessemer trust:
   checked: '2026-12-22'
+betanxt:
+  checked: '2026-12-26'
 biodesix:
   checked: '2026-11-10'
 biogen:
@@ -412,8 +428,12 @@ cambridge consultants:
   checked: '2026-10-31'
 camping world:
   checked: '2026-11-14'
+canadian national railway:
+  checked: '2026-12-26'
 cantor fitzgerald:
   checked: '2026-11-13'
+capcom:
+  checked: '2026-12-26'
 capital:
   checked: '2026-09-23'
 capital de recherche tower:
@@ -478,12 +498,16 @@ charles schwab:
   checked: '2026-08-29'
 charter manufacturing:
   checked: '2026-09-17'
+chartway credit union:
+  checked: '2026-12-26'
 chatham financial:
   checked: '2026-11-12'
 chicago trading:
   checked: '2026-08-29'
 chick fil a:
   checked: '2026-12-04'
+chiesi:
+  checked: '2026-12-26'
 chs:
   checked: '2026-09-25'
 chubb:
@@ -610,6 +634,8 @@ crane:
   checked: '2026-12-05'
 creative artists agency:
   checked: '2026-10-20'
+crh:
+  checked: '2026-12-26'
 crocs:
   checked: '2026-12-15'
 crowdstrike:
@@ -644,6 +670,8 @@ daimler truck:
   checked: '2026-09-23'
 dallas fort worth international airport:
   checked: '2026-09-17'
+dallas mavericks:
+  checked: '2026-12-26'
 danaher:
   checked: '2026-09-11'
 dandy:
@@ -690,6 +718,8 @@ dimensional fund advisors:
   checked: '2026-08-29'
 directv:
   checked: '2026-09-04'
+district municipality of muskoka:
+  checked: '2026-12-26'
 divergent technologies:
   checked: '2026-10-31'
 diversified energy:
@@ -730,10 +760,14 @@ dwyeromega:
   checked: '2026-11-06'
 dymon asia capital:
   checked: '2026-12-01'
+e gineering:
+  checked: '2026-12-26'
 eaton:
   checked: '2026-12-19'
 ecolab:
   checked: '2026-08-29'
+edible brands:
+  checked: '2026-12-26'
 edison international:
   checked: '2026-09-01'
 ekimetrics:
@@ -742,6 +776,8 @@ elanco:
   checked: '2026-10-10'
 electronic arts:
   checked: '2026-09-22'
+electronic theatre controls etc:
+  checked: '2026-12-26'
 element biosciences:
   checked: '2026-12-22'
 elevance health:
@@ -752,6 +788,8 @@ elk valley resources:
   checked: '2026-08-29'
 ellipsis labs:
   checked: '2026-08-29'
+elmington:
+  checked: '2026-12-26'
 emc insurance:
   checked: '2026-09-12'
 emergent:
@@ -770,6 +808,8 @@ encepta:
   checked: '2026-12-23'
 encore:
   checked: '2026-11-21'
+endeavour:
+  checked: '2026-12-26'
 energy solutions:
   checked: '2026-11-24'
 energy transfer partners:
@@ -816,6 +856,8 @@ ernst young:
   checked: '2026-09-04'
 esri:
   checked: '2026-11-24'
+essilorluxottica:
+  checked: '2026-12-26'
 etched:
   checked: '2026-10-06'
 eulerity:
@@ -844,6 +886,8 @@ fanduel:
   checked: '2026-10-21'
 fannie mae:
   checked: '2026-08-29'
+farm bureau financial services:
+  checked: '2026-12-26'
 farmers mutual hail:
   checked: '2026-10-31'
 fast enterprises:
@@ -900,6 +944,8 @@ fortrea:
   checked: '2026-11-10'
 forward networks:
   checked: '2026-12-10'
+fossil:
+  checked: '2026-12-26'
 franklin electric:
   checked: '2026-09-24'
 frazer nash consultancy:
@@ -1010,10 +1056,14 @@ great american insurance:
   checked: '2026-10-02'
 great southern wood preserving:
   checked: '2026-11-21'
+greater new york mutual insurance:
+  checked: '2026-12-26'
 greenheck:
   checked: '2026-09-05'
 greenlancer:
   checked: '2026-12-17'
+greystar worldwide:
+  checked: '2026-12-26'
 greystone:
   checked: '2026-11-12'
 grow financial federal credit union:

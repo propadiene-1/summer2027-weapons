@@ -66,6 +66,8 @@ air products:
   checked: '2026-08-29'
 air space intelligence:
   checked: '2026-12-16'
+air transport services:
+  checked: '2026-12-27'
 airbnb:
   checked: '2026-11-12'
 airbus:
@@ -488,6 +490,8 @@ cenovus energy:
   checked: '2026-10-29'
 centene:
   checked: '2026-09-19'
+central arizona project:
+  checked: '2026-12-27'
 centrica:
   checked: '2026-12-22'
 centurylink:
@@ -530,12 +534,20 @@ citi:
   checked: '2026-09-02'
 citizens financial:
   checked: '2026-09-11'
+city of huntsville:
+  checked: '2026-12-27'
+city of mountain view:
+  checked: '2026-12-27'
+city of saint paul:
+  checked: '2026-12-27'
 city of woodstock:
   checked: '2026-12-15'
 clarios:
   checked: '2026-09-02'
 clean harbors:
   checked: '2026-10-29'
+clear:
+  checked: '2026-12-27'
 cleveland cliffs:
   checked: '2026-09-14'
 clo virtual fashion:
@@ -676,6 +688,8 @@ danaher:
   checked: '2026-09-11'
 dandy:
   checked: '2026-10-01'
+dare:
+  checked: '2026-12-27'
 databricks:
   checked: '2026-10-03'
 datacor:
@@ -716,6 +730,8 @@ dick s sporting goods:
   checked: '2026-09-08'
 dimensional fund advisors:
   checked: '2026-08-29'
+dimensional innovations:
+  checked: '2026-12-27'
 directv:
   checked: '2026-09-04'
 district municipality of muskoka:
@@ -878,6 +894,8 @@ f g:
   checked: '2026-10-30'
 f5:
   checked: '2026-10-07'
+fairfax water:
+  checked: '2026-12-27'
 faith technologies:
   checked: '2026-12-23'
 fanatics:
@@ -1020,6 +1038,8 @@ georgian partners growth:
   checked: '2026-11-20'
 ghd:
   checked: '2026-12-04'
+girl scouts of eastern missouri:
+  checked: '2026-12-27'
 glean:
   checked: '2026-10-02'
 glencore:
@@ -1110,6 +1130,8 @@ heliux:
   checked: '2026-08-29'
 hendrickson:
   checked: '2026-12-25'
+henkel:
+  checked: '2026-12-27'
 henry ford health:
   checked: '2026-12-21'
 hermeus:
@@ -1120,6 +1142,8 @@ hexagon ab:
   checked: '2026-09-04'
 hf sinclair:
   checked: '2026-09-15'
+hidden level:
+  checked: '2026-12-27'
 highgate:
   checked: '2026-09-15'
 highmark health:
@@ -1160,6 +1184,8 @@ hp iq:
   checked: '2026-09-01'
 hpr hyannis port research:
   checked: '2026-08-29'
+hubbell:
+  checked: '2026-12-27'
 hud:
   checked: '2026-12-16'
 hudl:
@@ -1212,10 +1238,16 @@ illinois tool works:
   checked: '2026-09-24'
 illumio:
   checked: '2026-11-24'
+imanage:
+  checked: '2026-12-27'
 imc trading:
   checked: '2026-08-29'
 imeg:
   checked: '2026-08-29'
+imerys:
+  checked: '2026-12-27'
+img academy:
+  checked: '2026-12-27'
 immuta:
   checked: '2026-09-10'
 impulse space:
@@ -1254,6 +1286,8 @@ intercept:
   checked: '2026-11-28'
 intercontinental exchange:
   checked: '2026-10-31'
+interfor:
+  checked: '2026-12-27'
 intermountain healthcare:
   checked: '2026-12-01'
 international:
@@ -1318,6 +1352,8 @@ jones lang lasalle:
   checked: '2026-10-09'
 jp morgan chase:
   checked: '2026-08-29'
+jpl:
+  checked: '2026-12-27'
 jsx:
   checked: '2026-11-13'
 jump trading:
@@ -1340,6 +1376,8 @@ keysight technologies:
   checked: '2026-09-05'
 khan academy:
   checked: '2026-10-06'
+kimball international:
+  checked: '2026-12-27'
 kimley horn:
   checked: '2026-11-25'
 kinder morgan:
@@ -1376,6 +1414,8 @@ l l bean:
   checked: '2026-11-07'
 labcorp:
   checked: '2026-09-12'
+lam research:
+  checked: '2026-12-27'
 land o lakes:
   checked: '2026-09-04'
 landmark credit union:
@@ -1386,6 +1426,8 @@ langan engineering environmental services:
   checked: '2026-12-03'
 lansing board of water light:
   checked: '2026-12-25'
+lanteris space systems:
+  checked: '2026-12-27'
 lawrence livermore national laboratory llnl:
   checked: '2026-08-29'
 lazard:
@@ -1400,6 +1442,8 @@ leidos:
   checked: '2026-08-29'
 lendable:
   checked: '2026-10-09'
+lennar:
+  checked: '2026-12-27'
 lennox international:
   checked: '2026-09-18'
 leonardo:
@@ -1420,12 +1464,16 @@ lightmatter:
   checked: '2026-11-17'
 lilly usa:
   checked: '2026-12-15'
+linde:
+  checked: '2026-12-27'
 lindt spr ngli:
   checked: '2026-12-25'
 linkedin:
   checked: '2026-10-21'
 live oak bank:
   checked: '2026-09-16'
+los angeles capital:
+  checked: '2026-12-27'
 los angeles dodgers:
   checked: '2026-11-21'
 lowe s:
@@ -1448,6 +1496,8 @@ lux aeterna:
   checked: '2026-12-18'
 lyft:
   checked: '2026-09-12'
+lynco products:
+  checked: '2026-12-27'
 m t bank:
   checked: '2026-12-03'
 mackenzie investments:

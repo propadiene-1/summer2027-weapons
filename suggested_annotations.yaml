@@ -220,6 +220,14 @@ CDM Smith:
       match_confidence: 1.0
       needs_review: false
       source: usaspending
+CLEAR:
+  flags:
+    defense:
+      confirmed: false
+      detail: "DoD contracts ~$54,097,294 (2021\u20132026, 1 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
 Cardinal Health:
   flags:
     defense:

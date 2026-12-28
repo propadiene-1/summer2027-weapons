@@ -88,6 +88,8 @@ alixpartners:
   checked: '2026-08-29'
 all options:
   checked: '2026-11-17'
+all purpose:
+  checked: '2026-12-28'
 allegheny county:
   checked: '2026-08-29'
 allen control systems:
@@ -186,10 +188,14 @@ aramco americas:
   checked: '2026-10-23'
 arc:
   checked: '2026-10-03'
+arc resources:
+  checked: '2026-12-28'
 arch capital:
   checked: '2026-09-01'
 arconic:
   checked: '2026-09-24'
+ariensco:
+  checked: '2026-12-28'
 arkansas blue cross:
   checked: '2026-12-03'
 armadin:
@@ -272,6 +278,8 @@ baird:
   checked: '2026-09-03'
 baker hughes:
   checked: '2026-11-28'
+ball:
+  checked: '2026-12-28'
 bandwidth:
   checked: '2026-11-25'
 bank of montreal:
@@ -306,6 +314,10 @@ bdo canada:
   checked: '2026-12-24'
 bedrock robotics:
   checked: '2026-09-11'
+beech nut nutrition:
+  checked: '2026-12-28'
+beli:
+  checked: '2026-12-28'
 belvedere trading:
   checked: '2026-08-29'
 benchling:
@@ -674,6 +686,8 @@ cybernetic labs:
   checked: '2026-08-29'
 cylndr studios:
   checked: '2026-12-23'
+cypherpunk:
+  checked: '2026-12-28'
 cyvl:
   checked: '2026-09-17'
 daikin comfort:
@@ -982,6 +996,8 @@ galaxy:
   checked: '2026-12-11'
 galderma:
   checked: '2026-12-19'
+gallo:
+  checked: '2026-12-28'
 gallup:
   checked: '2026-09-09'
 garda capital partners:
@@ -1036,6 +1052,8 @@ genworth financial:
   checked: '2026-08-29'
 georgian partners growth:
   checked: '2026-11-20'
+geronimo power:
+  checked: '2026-12-28'
 ghd:
   checked: '2026-12-04'
 girl scouts of eastern missouri:
@@ -1136,6 +1154,8 @@ henry ford health:
   checked: '2026-12-21'
 hermeus:
   checked: '2026-09-02'
+herschend:
+  checked: '2026-12-28'
 hewlett packard enterprise:
   checked: '2026-10-06'
 hexagon ab:
@@ -1224,6 +1244,8 @@ icapital network:
   checked: '2026-11-20'
 icf international:
   checked: '2026-09-07'
+icm:
+  checked: '2026-12-28'
 iconiq capital:
   checked: '2026-11-27'
 id me:
@@ -1258,6 +1280,8 @@ infinitequant:
   checked: '2026-08-29'
 infleqtion:
   checked: '2026-10-28'
+ingersoll rand:
+  checked: '2026-12-28'
 ingredion:
   checked: '2026-09-02'
 inmar intelligence:
@@ -1320,6 +1344,8 @@ itt:
   checked: '2026-10-01'
 j m smucker:
   checked: '2026-10-14'
+j wagner:
+  checked: '2026-12-28'
 jabil:
   checked: '2026-09-24'
 jack henry:
@@ -1370,6 +1396,8 @@ kentucky farm bureau:
   checked: '2026-12-10'
 ketjen:
   checked: '2026-09-11'
+keurig dr pepper:
+  checked: '2026-12-28'
 keybank:
   checked: '2026-08-29'
 keysight technologies:
@@ -1414,6 +1442,8 @@ l l bean:
   checked: '2026-11-07'
 labcorp:
   checked: '2026-09-12'
+lactalis:
+  checked: '2026-12-28'
 lam research:
   checked: '2026-12-27'
 land o lakes:
@@ -1502,6 +1532,8 @@ m t bank:
   checked: '2026-12-03'
 mackenzie investments:
   checked: '2026-08-29'
+macom:
+  checked: '2026-12-28'
 macy s:
   checked: '2026-10-06'
 magnite:
@@ -1514,12 +1546,16 @@ mantech:
   checked: '2026-11-26'
 manulife financial:
   checked: '2026-08-29'
+mapei:
+  checked: '2026-12-28'
 marathon petroleum:
   checked: '2026-09-25'
 marmon:
   checked: '2026-08-29'
 marriott vacations worldwide:
   checked: '2026-11-03'
+mars discovery district:
+  checked: '2026-12-28'
 marsh:
   checked: '2026-08-29'
 marsh mclennan:
@@ -1536,10 +1572,16 @@ mastercard:
   checked: '2026-08-29'
 matillion:
   checked: '2026-11-10'
+mativ:
+  checked: '2026-12-28'
 maven securities:
   checked: '2026-08-29'
+maximus:
+  checked: '2026-12-28'
 mayo clinic:
   checked: '2026-10-27'
+mazda toyota manufacturing usa:
+  checked: '2026-12-28'
 mcdonald s:
   checked: '2026-11-17'
 mckesson:
@@ -1554,6 +1596,8 @@ medline:
   checked: '2026-09-01'
 medpace:
   checked: '2026-08-29'
+medpro:
+  checked: '2026-12-28'
 medtronic:
   checked: '2026-08-29'
 megazonecloud:
@@ -1604,6 +1648,12 @@ microsoft:
   checked: '2026-09-02'
 midland states bank:
   checked: '2026-10-06'
+midwest heritage:
+  checked: '2026-12-28'
+millennial software solutions:
+  checked: '2026-12-28'
+miller industries:
+  checked: '2026-12-28'
 millerknoll:
   checked: '2026-12-19'
 milliman:

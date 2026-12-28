@@ -538,6 +538,14 @@ Huntington Ingalls Industries:
       match_confidence: 1.0
       needs_review: false
       source: usaspending
+ICM:
+  flags:
+    defense:
+      confirmed: false
+      detail: "DoD contracts ~$1,024,615,520 (2021\u20132026, 9 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
 Innovative Defense Technologies:
   flags:
     defense:
@@ -665,6 +673,14 @@ Marvell:
     defense:
       confirmed: false
       detail: "DoD contracts ~$184,332,137 (2021\u20132026, 1 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
+Maximus:
+  flags:
+    defense:
+      confirmed: false
+      detail: "DoD contracts ~$95,704,297 (2021\u20132026, 4 awards)"
       match_confidence: 1.0
       needs_review: false
       source: usaspending

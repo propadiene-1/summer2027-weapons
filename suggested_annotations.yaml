@@ -414,6 +414,14 @@ Gartner:
       match_confidence: 1.0
       needs_review: false
       source: usaspending
+General Atomics:
+  flags:
+    defense:
+      confirmed: false
+      detail: "DoD contracts ~$10,591,733,806 (2021\u20132026, 10 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
 General Dynamics Information Technology:
   flags:
     defense:
@@ -819,6 +827,14 @@ OCC:
     defense:
       confirmed: false
       detail: "DoD contracts ~$209,885,628 (2021\u20132026, 6 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
+Oceaneering:
+  flags:
+    defense:
+      confirmed: false
+      detail: "DoD contracts ~$640,021,020 (2021\u20132026, 10 awards)"
       match_confidence: 1.0
       needs_review: false
       source: usaspending

@@ -114,6 +114,8 @@ altar d state:
   checked: '2026-09-16'
 altman solon:
   checked: '2026-10-29'
+altren ai:
+  checked: '2026-12-29'
 amazon:
   checked: '2026-09-04'
 amca:
@@ -192,6 +194,8 @@ arc resources:
   checked: '2026-12-28'
 arch capital:
   checked: '2026-09-01'
+archer daniels midland:
+  checked: '2026-12-29'
 arconic:
   checked: '2026-09-24'
 ariensco:
@@ -378,6 +382,8 @@ bose:
   checked: '2026-10-08'
 boson ai:
   checked: '2026-10-24'
+boston children s hospital:
+  checked: '2026-12-29'
 boston consulting:
   checked: '2026-10-14'
 boston dynamics:
@@ -574,6 +580,8 @@ cno financial:
   checked: '2026-08-29'
 cobank:
   checked: '2026-09-19'
+codal:
+  checked: '2026-12-29'
 cogna:
   checked: '2026-09-19'
 cognex:
@@ -590,6 +598,8 @@ collier aerospace:
   checked: '2026-09-10'
 colliers:
   checked: '2026-11-28'
+cologix:
+  checked: '2026-12-29'
 commerce bank:
   checked: '2026-08-29'
 commonai c i c:
@@ -1028,6 +1038,8 @@ genentech:
   checked: '2026-10-21'
 generac:
   checked: '2026-09-18'
+general atomics:
+  checked: '2026-12-29'
 general dynamics information technology:
   checked: '2026-09-15'
 general dynamics mission systems:
@@ -1244,6 +1256,8 @@ icapital network:
   checked: '2026-11-20'
 icf international:
   checked: '2026-09-07'
+icims:
+  checked: '2026-12-29'
 icm:
   checked: '2026-12-28'
 iconiq capital:
@@ -1658,14 +1672,24 @@ millerknoll:
   checked: '2026-12-19'
 milliman:
   checked: '2026-11-21'
+milwaukee bucks:
+  checked: '2026-12-29'
 mindex:
   checked: '2026-10-02'
 mirego:
   checked: '2026-12-19'
+mit lincoln laboratory:
+  checked: '2026-12-29'
+mitek:
+  checked: '2026-12-29'
+mitsubishi electric research laboratories:
+  checked: '2026-12-29'
 mitsubishi ufg:
   checked: '2026-10-09'
 mks instruments:
   checked: '2026-08-29'
+mobius logic:
+  checked: '2026-12-29'
 moderna:
   checked: '2026-09-05'
 modernizing medicine:
@@ -1694,12 +1718,20 @@ motorola solutions:
   checked: '2026-11-03'
 mott macdonald:
   checked: '2026-12-12'
+mp f:
+  checked: '2026-12-29'
+mtsi:
+  checked: '2026-12-29'
 mufg:
   checked: '2026-10-09'
+municipality of chatham kent:
+  checked: '2026-12-29'
 muon space:
   checked: '2026-10-16'
 nasdaq:
   checked: '2026-09-17'
+national basketball players association:
+  checked: '2026-12-29'
 national information solutions cooperative:
   checked: '2026-09-03'
 national life:
@@ -1738,8 +1770,12 @@ neuberger berman:
   checked: '2026-09-23'
 neurocrine biosciences:
   checked: '2026-12-24'
+new york life insurance:
+  checked: '2026-12-29'
 new york mets:
   checked: '2026-10-03'
+new york power authority:
+  checked: '2026-12-29'
 newell brands:
   checked: '2026-10-22'
 newmont:
@@ -1790,10 +1826,14 @@ nov:
   checked: '2026-09-17'
 nova tech:
   checked: '2026-09-10'
+novacore:
+  checked: '2026-12-29'
 novelis:
   checked: '2026-11-05'
 nrdc:
   checked: '2026-11-05'
+nsight:
+  checked: '2026-12-29'
 nucor:
   checked: '2026-09-04'
 nuro:
@@ -1808,6 +1848,10 @@ obsidian entertainment:
   checked: '2026-10-31'
 occ:
   checked: '2026-09-18'
+oceaneering:
+  checked: '2026-12-29'
+oceanfirst bank:
+  checked: '2026-12-29'
 oceanx:
   checked: '2026-12-24'
 oclc:
@@ -1820,6 +1864,8 @@ old mission:
   checked: '2026-08-29'
 olix:
   checked: '2026-10-29'
+omers:
+  checked: '2026-12-29'
 one finance:
   checked: '2026-09-09'
 oneethos:
@@ -1854,6 +1900,8 @@ pacific life:
   checked: '2026-09-26'
 pacific northwest national laboratory:
   checked: '2026-11-03'
+padnos:
+  checked: '2026-12-29'
 palomar:
   checked: '2026-10-03'
 panagora:
@@ -1882,6 +1930,8 @@ patreon:
   checked: '2026-10-20'
 pattern:
   checked: '2026-10-23'
+paylocity:
+  checked: '2026-12-29'
 paypal:
   checked: '2026-09-05'
 pdt partners:

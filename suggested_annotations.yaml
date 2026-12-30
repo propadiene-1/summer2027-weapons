@@ -922,6 +922,14 @@ Polaris:
       match_confidence: 1.0
       needs_review: false
       source: usaspending
+QinetiQ:
+  flags:
+    defense:
+      confirmed: false
+      detail: "DoD contracts ~$308,311,660 (2021\u20132026, 8 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
 Qorvo:
   flags:
     defense:

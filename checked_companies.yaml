@@ -26,6 +26,8 @@ aci worldwide:
   checked: '2026-10-23'
 acima:
   checked: '2026-09-21'
+activision blizzard:
+  checked: '2026-12-31'
 acuity:
   checked: '2026-09-30'
 acuity insurance:
@@ -414,6 +416,8 @@ brookfield:
   checked: '2026-10-15'
 brooklyn public library:
   checked: '2026-12-25'
+brooks running:
+  checked: '2026-12-31'
 bruce power:
   checked: '2026-12-02'
 brunswick:
@@ -464,6 +468,8 @@ capital one:
   checked: '2026-08-29'
 capital power:
   checked: '2026-11-13'
+capital services:
+  checked: '2026-12-31'
 capstone investment advisors:
   checked: '2026-10-01'
 captech consulting:
@@ -706,6 +712,8 @@ daikin comfort:
   checked: '2026-11-21'
 daimler truck:
   checked: '2026-09-23'
+dalio family office:
+  checked: '2026-12-31'
 dallas fort worth international airport:
   checked: '2026-09-17'
 dallas mavericks:
@@ -1066,6 +1074,8 @@ genius ai:
   checked: '2026-10-30'
 genius sports:
   checked: '2026-12-12'
+genmab:
+  checked: '2026-12-31'
 genworth financial:
   checked: '2026-08-29'
 georgian partners growth:
@@ -1146,6 +1156,8 @@ h r block:
   checked: '2026-09-29'
 hadrian:
   checked: '2026-09-03'
+haemonetics:
+  checked: '2026-12-31'
 haleon:
   checked: '2026-12-12'
 handshake:
@@ -1272,6 +1284,8 @@ iconiq capital:
   checked: '2026-11-27'
 id me:
   checked: '2026-09-05'
+idaho national laboratory:
+  checked: '2026-12-31'
 idemia:
   checked: '2026-10-06'
 iheartmedia:
@@ -1432,6 +1446,8 @@ kimley horn:
   checked: '2026-11-25'
 kinder morgan:
   checked: '2026-09-02'
+kinetic vision:
+  checked: '2026-12-31'
 kion:
   checked: '2026-10-23'
 kipp dc:
@@ -2206,6 +2222,8 @@ roche:
   checked: '2026-10-07'
 rocket companies:
   checked: '2026-12-18'
+rocket lab:
+  checked: '2026-12-31'
 rocket mortgage:
   checked: '2026-11-13'
 rockwell automation:
@@ -2328,6 +2346,8 @@ seven research:
   checked: '2026-12-05'
 shamrock foods:
   checked: '2026-12-02'
+shamrock trading:
+  checked: '2026-12-31'
 shape:
   checked: '2026-12-25'
 sharkninja:
@@ -2464,6 +2484,8 @@ state affairs:
   checked: '2026-10-14'
 state farm:
   checked: '2026-09-04'
+state of iowa:
+  checked: '2026-12-31'
 state of north carolina:
   checked: '2026-12-08'
 state of wisconsin investment board:
@@ -2474,10 +2496,14 @@ steel:
   checked: '2026-10-20'
 steel dynamics:
   checked: '2026-09-03'
+stellantis:
+  checked: '2026-12-31'
 stepstone:
   checked: '2026-08-29'
 stifel:
   checked: '2026-12-10'
+stmicroelectronics:
+  checked: '2026-12-31'
 stoke space:
   checked: '2026-09-03'
 str:
@@ -2530,6 +2556,8 @@ tactile medical:
   checked: '2026-12-05'
 tahoe therapeutics:
   checked: '2026-12-16'
+take two:
+  checked: '2026-12-31'
 takeda:
   checked: '2026-12-25'
 talos:
@@ -2554,10 +2582,16 @@ teledyne:
   checked: '2026-08-29'
 telus digital:
   checked: '2026-08-29'
+tenet healthcare:
+  checked: '2026-12-31'
 tensordyne:
   checked: '2026-12-02'
 tepa:
   checked: '2026-12-25'
+terac:
+  checked: '2026-12-31'
+terraform power:
+  checked: '2026-12-31'
 terranova:
   checked: '2026-12-13'
 terrapower:
@@ -2600,6 +2634,10 @@ the hartford:
   checked: '2026-08-29'
 the home depot:
   checked: '2026-09-03'
+the imagine:
+  checked: '2026-12-31'
+the kresge foundation:
+  checked: '2026-12-31'
 the marzetti:
   checked: '2026-11-10'
 the mj companies:
@@ -2674,6 +2712,8 @@ trainline:
   checked: '2026-11-18'
 trane technologies:
   checked: '2026-09-05'
+trans mountain:
+  checked: '2026-12-31'
 transcard payments:
   checked: '2026-09-05'
 transmarket:
@@ -2712,6 +2752,8 @@ type one energy:
   checked: '2026-12-25'
 u s bank:
   checked: '2026-09-10'
+u s venture:
+  checked: '2026-12-31'
 udig:
   checked: '2026-09-22'
 uipath:
@@ -2734,6 +2776,8 @@ united launch alliance:
   checked: '2026-09-08'
 united parcel service:
   checked: '2026-09-06'
+united states steel:
+  checked: '2026-12-31'
 universal health services:
   checked: '2026-09-06'
 university for atmospheric research:
@@ -2756,6 +2800,8 @@ usafacts:
   checked: '2026-12-05'
 v2x:
   checked: '2026-09-18'
+vanderbilt mortgage and finance:
+  checked: '2026-12-31'
 vanguard:
   checked: '2026-08-29'
 varda space:
@@ -2796,6 +2842,8 @@ viking forest products:
   checked: '2026-12-10'
 viking global:
   checked: '2026-09-22'
+village of hoffman estates:
+  checked: '2026-12-31'
 virginia green:
   checked: '2026-12-10'
 virtu financial:
@@ -2890,6 +2938,8 @@ withum:
   checked: '2026-12-03'
 wolf:
   checked: '2026-11-05'
+woodmenlife:
+  checked: '2026-12-31'
 woodward governor:
   checked: '2026-11-21'
 woolpert:

@@ -338,6 +338,20 @@ Eaton:
       match_confidence: 1.0
       needs_review: false
       source: usaspending
+Empower:
+  flags:
+    defense:
+      confirmed: false
+      detail: "DoD contracts ~$962,571,138 (2021\u20132026, 10 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
+    ice:
+      confirmed: false
+      detail: "ICE contracts ~$9,273,162 (2021\u20132026, 3 awards)"
+      match_confidence: 1.0
+      needs_review: false
+      source: usaspending
 Encore:
   flags:
     defense:
